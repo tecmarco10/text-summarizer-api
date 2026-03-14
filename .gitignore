@@ -1,0 +1,12 @@
+common/.js/
+common/.jvm/
+common/.native/
+core/.js/
+core/.jvm/
+core/.native/
+node_modules/
+programGenerator/.jvm/
+project/project/
+project/target/
+target/
+.bsp/
